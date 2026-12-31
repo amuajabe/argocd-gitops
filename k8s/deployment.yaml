@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: react-app
-          image: ghcr.io/amuajabe/argocd-react-demo:d85b098110b29cfe033a4e06686918427d933b19
+          image: ghcr.io/amuajabe/argocd-react-demo:51c30e80cacd511de24ef389913ae108cd009cba
           imagePullPolicy: Always
           ports:
             - containerPort: 80
